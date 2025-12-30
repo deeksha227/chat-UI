@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat UI</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="chat-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Chats</h2>
+
+        <div class="chat-user active">
+            <div class="avatar">A</div>
+            <div>
+                <h4>Alice</h4>
+                <p>Typing...</p>
+            </div>
+        </div>
+
+        <div class="chat-user">
+            <div class="avatar">B</div>
+            <div>
+                <h4>Bob</h4>
+                <p>See you soon</p>
+            </div>
+        </div>
+
+        <div class="chat-user">
+            <div class="avatar">C</div>
+            <div>
+                <h4>Charlie</h4>
+                <p>Thanks!</p>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Chat Area -->
+    <main class="chat-area">
+
+        <header class="chat-header">
+            <div class="user-info">
+                <div class="avatar">A</div>
+                <h3>Alice</h3>
+            </div>
+        </header>
+
+        <section class="messages">
+            <div class="message received">
+                Hi! How are you?
+            </div>
+
+            <div class="message sent">
+                I'm good 😊 How about you?
+            </div>
+
+            <div class="message received">
+                Doing great! Working on the project.
+            </div>
+
+            <div class="message sent">
+                Awesome! Let me know if you need help.
+            </div>
+        </section>
+
+        <footer class="chat-input">
+            <input type="text" placeholder="Type a message..." />
+            <button>➤</button>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
